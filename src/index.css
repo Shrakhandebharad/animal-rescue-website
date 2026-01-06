@@ -96,7 +96,7 @@ body {
 
 .hero {
   min-height: 90vh;
-  background-image: url("dog.jpeg"); /* your image */
+  background-image: url("../public/dog.jpeg"); /* your image */
   background-size: cover;      /* ⭐ key line */
   background-position: center; /* ⭐ key line */
   background-repeat: no-repeat;
@@ -241,19 +241,19 @@ body {
 
 /* Background images */
 .trauma {
-  background-image: url("care.jpeg");
+  background-image: url("../public/care.jpeg");
 }
 
 .resque {
-  background-image: url("resque.jpeg");
+  background-image: url("../public/resque.jpeg");
 }
 
 .Seafty {
-  background-image: url("Seafty.jpeg");
+  background-image: url("../public/Seafty.jpeg");
 }
 
 .eduction {
-  background-image: url("eduction.jpeg");
+  background-image: url("../public/eduction.jpeg");
 }
 
 
